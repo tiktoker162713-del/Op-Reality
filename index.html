@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAIZ GAMER OFFICIAL | Device Registration</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background: #0b0f19; color: #ffffff; display: flex; flex-direction: column; align-items: center; padding: 20px; }
+        .container { max-width: 500px; width: 100%; background: #131a2a; border: 1px solid #1e293b; border-radius: 16px; padding: 25px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); margin-bottom: 20px; }
+        .header { text-align: center; margin-bottom: 25px; }
+        .logo { width: 60px; height: 60px; background: linear-gradient(135deg, #00f2fe, #4facfe); color: #000; font-weight: bold; font-size: 24px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 10px; }
+        h1 { font-size: 22px; letter-spacing: 1px; color: #38bdf8; }
+        p.sub { font-size: 12px; color: #94a3b8; margin-top: 5px; }
+        label { display: block; font-size: 13px; color: #cbd5e1; margin: 15px 0 6px; }
+        input, select { width: 100%; padding: 12px; background: #0f172a; border: 1px solid #334155; border-radius: 8px; color: #fff; font-size: 14px; outline: none; }
+        input:focus, select:focus { border-color: #38bdf8; }
+        button { width: 100%; padding: 14px; background: linear-gradient(90deg, #0284c7, #38bdf8); border: none; border-radius: 8px; color: #fff; font-weight: bold; font-size: 15px; cursor: pointer; margin-top: 20px; transition: 0.3s; }
+        button:hover { opacity: 0.9; }
+        .social-links { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 20px; }
+        .social-links a { text-decoration: none; background: #1e293b; color: #e2e8f0; padding: 8px 12px; border-radius: 6px; font-size: 12px; border: 1px solid #334155; transition: 0.2s; }
+        .social-links a:hover { border-color: #38bdf8; color: #38bdf8; }
+        .stats { display: flex; gap: 10px; margin-top: 15px; }
+        .stat-box { flex: 1; background: #0f172a; padding: 15px; border-radius: 10px; text-align: center; border: 1px solid #1e293b; }
+        .stat-box h2 { color: #38bdf8; font-size: 24px; }
+        .stat-box span { font-size: 11px; color: #94a3b8; }
+        .analytics-box { background: #0f172a; padding: 12px; border-radius: 10px; margin-top: 15px; border: 1px solid #1e293b; font-size: 12px; }
+        .analytics-item { display: flex; justify-content: space-between; padding: 6px 0; border-bottom: 1px solid #1e293b; }
+        .analytics-item:last-child { border-bottom: none; }
+        table { width: 100%; border-collapse: collapse; margin-top: 15px; font-size: 12px; }
+        th, td { padding: 10px; text-align: left; border-bottom: 1px solid #1e293b; }
+        th { color: #38bdf8; }
+        .hidden { display: none; }
+        #msg { text-align: center; margin-top: 12px; font-size: 13px; color: #4ade80; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="header">
+            <div class="logo">MG</div>
+            <h1>MAIZ GAMER OFFICIAL</h1>
+            <p class="sub">GLOBAL DEVICE REGISTRATION PORTAL</p>
+        </div>
+
+        <label>📱 Device Name</label>
+        <input type="text" id="deviceName" placeholder="e.g. Infinix Note 30 / iPhone 13" required>
+
+        <label>⚡ Select RAM</label>
+        <select id="ram">
+            <option value="">Choose RAM</option>
+            <option value="2 GB">2 GB</option>
+            <option value="3 GB">3 GB</option>
+            <option value="4 GB">4 GB</option>
+            <option value="6 GB">6 GB</option>
+            <option value="8 GB">8 GB</option>
+            <option value="12 GB">12 GB</option>
+            <option value="16 GB">16 GB</option>
+            <option value="24 GB">24 GB</option>
+            <option value="Other">Other</option>
+        </select>
+
+        <label>🌍 Select Your Country</label>
+        <select id="country">
+            <option value="">Choose your country</option>
+            <option value="Pakistan">🇵🇰 Pakistan</option>
+            <option value="India">🇮🇳 India</option>
+            <option value="Bangladesh">🇧🇩 Bangladesh</option>
+            <option value="Nepal">🇳🇵 Nepal</option>
+            <option value="Sri Lanka">🇱🇰 Sri Lanka</option>
+            <option value="Afghanistan">🇦🇫 Afghanistan</option>
+            <option value="Indonesia">🇮🇩 Indonesia</option>
+            <option value="Malaysia">🇲🇾 Malaysia</option>
+            <option value="Saudi Arabia">🇸🇦 Saudi Arabia</option>
+            <option value="UAE">🇦🇪 United Arab Emirates</option>
+            <option value="Qatar">🇶🇦 Qatar</option>
+            <option value="Kuwait">🇰🇼 Kuwait</option>
+            <option value="Oman">🇴🇲 Oman</option>
+            <option value="Turkey">🇹🇷 Turkey</option>
+            <option value="UK">🇬🇧 United Kingdom</option>
+            <option value="USA">🇺🇸 United States</option>
+            <option value="Canada">🇨🇦 Canada</option>
+            <option value="Other">🌐 Other</option>
+        </select>
+
+        <button onclick="submitDevice()">SUBMIT DEVICE INFORMATION →</button>
+        <div id="msg"></div>
+
+        <div class="social-links">
+            <a href="https://www.youtube.com/@maizxfaiz_official" target="_blank">▶ YouTube Official</a>
+            <a href="https://whatsapp.com/channel/0029VbCyb2q4yltUmlRNPI3K" target="_blank">◉ WhatsApp</a>
+            <a href="https://tiktok.com/@choudharyhon7" target="_blank">♪ TikTok</a>
+        </div>
+    </div>
+
+    <div class="container">
+        <h3 style="font-size: 15px; color: #f87171; text-align: center;">🔐 PRIVATE ADMIN DASHBOARD</h3>
+        <div id="loginBox">
+            <input type="password" id="adminPass" placeholder="Enter Admin Password">
+            <button onclick="checkAdmin()" style="background: #334155;">LOGIN</button>
+        </div>
+
+        <div id="adminPanel" class="hidden">
+            <div class="stats">
+                <div class="stat-box">
+                    <h2 id="totalUsers">0</h2>
+                    <span>TOTAL REGISTERED USERS</span>
+                </div>
+                <div class="stat-box">
+                    <h2 id="totalCountries">0</h2>
+                    <span>COUNTRIES REPRESENTED</span>
+                </div>
+            </div>
+
+            <div class="analytics-box">
+                <h4 style="color: #38bdf8; margin-bottom: 8px;">🌍 COUNTRY-WISE ANALYTICS</h4>
+                <div id="countryAnalytics">Loading analytics...</div>
+            </div>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Date / Time</th>
+                        <th>Device</th>
+                        <th>RAM</th>
+                        <th>Country</th>
+                    </tr>
+                </thead>
+                <tbody id="recordsTable"></tbody>
+            </table>
+        </div>
+    </div>
+
+    <script type="module">
+        import { initializeApp } from "https://gstatic.com";
+        import { getFirestore, collection, addDoc, onSnapshot, query, orderBy, serverTimestamp } from "https://gstatic.com";
+
+        const firebaseConfig = {
+            apiKey: "AIzaSyDg10nyL3cWWz4lfZTwljc32TR6En9dDl0",
+            authDomain: "https://firebaseapp.com",
+            projectId: "maiz-cloud",
+            storageBucket: "maiz-cloud.firebasestorage.app",
+            messagingSenderId: "363537168588",
+            appId: "1:363537168588:web:38592492cd67edf05aaa69"
+        };
+
+        const app = initializeApp(firebaseConfig);
+        const db = getFirestore(app);
+
+        window.submitDevice = async function() {
+            const device = document.getElementById('deviceName').value.trim();
+            const ram = document.getElementById('ram').value;
+            const country = document.getElementById('country').value;
+            const msg = document.getElementById('msg');
+
+            if (!device || !ram || !country) {
+                alert("Please fill all fields!");
+                return;
+            }
+
+            try {
+                await addDoc(collection(db, "registrations"), {
+                    device: device,
+                    ram: ram,
+                    country: country,
+                    date: new Date().toLocaleString(),
+                    createdAt: serverTimestamp()
+                });
+                msg.innerText = "✅ Device Registered Successfully!";
+                document.getElementById('deviceName').value = "";
+            } catch (e) {
+                alert("Error saving data: " + e.message);
+            }
+        }
+
+        window.checkAdmin = function() {
+            const pass = document.getElementById('adminPass').value;
+            if (pass === "maiz786") {
+                document.getElementById('loginBox').classList.add('hidden');
+                document.getElementById('adminPanel').classList.remove('hidden');
+                loadRecords();
+            } else {
+                alert("Wrong Password!");
+            }
+        }
+
+        function loadRecords() {
+            const q = query(collection(db, "registrations"), orderBy("createdAt", "desc"));
+            onSnapshot(q, (snapshot) => {
+                const table = document.getElementById('recordsTable');
+                const analyticsDiv = document.getElementById('countryAnalytics');
+                table.innerHTML = "";
+                let countryCounts = {};
+
+                snapshot.forEach((doc) => {
+                    const data = doc.data();
+                    countryCounts[data.country] = (countryCounts[data.country] || 0) + 1;
+
+                    table.innerHTML += `<tr>
+                        <td>${data.date || ''}</td>
+                        <td>${data.device}</td>
